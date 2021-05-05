@@ -1,5 +1,14 @@
 #  Project Wiki
 
+## Setting<設定>
+
+**プロジェクトセットアップ**
+
+[[手順](https://github.com/YuukiReiya/Template-OnlineProject/pull/1)]
+1. [Driveリンク](https://drive.google.com/file/d/1SXvE9SQQ4x3nTq0ITYzdfc0ekbXUGWgs/view)から`ProjectSetting.zip`をDL。<br>
+2. `Template-OnlineProject\Setup\`に配置。<br>
+3. `ProjectSetting.bat`を叩く。<br>
+
 ## Reference<参考>
 
 ## Resources<素材>
