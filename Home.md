@@ -10,7 +10,7 @@
 3. `ProjectSetting.bat`を叩く。<br>
 
 **Unity Editorで再生したときに"Hold on..."のポップアップが出る問題**
-
+<br>[こっち](https://github.com/YuukiReiya/Template-OnlineProject/wiki/%E5%82%99%E5%BF%98%E9%8C%B2)
 
 ## Reference<参考>
 
