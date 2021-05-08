@@ -9,6 +9,9 @@
 2. `Template-OnlineProject\Setup\`に配置。<br>
 3. `ProjectSetting.bat`を叩く。<br>
 
+**Unity Editorで再生したときに"Hold on..."のポップアップが出る問題**
+
+
 ## Reference<参考>
 
 ## Resources<素材>
