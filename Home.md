@@ -14,6 +14,9 @@
 
 ## Reference<参考>
 
+**Editor拡張**
+<br>[エディター拡張チートシート](https://zenn.dev/kumas/books/325ed71592f6f5/viewer/6e20d4)
+
 ## Resources<素材>
 
 **Scripts**
