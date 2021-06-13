@@ -31,3 +31,11 @@ MIT
 
 **Images**
 
+* [空想曲線](https://kopacurve.blog.fc2.com/)<br>
+ADVゲームUI画像
+```
+<利用規約>
+クレジット表記【必須】
+サイト｜空想曲線
+ＵＲＬ｜https://kopacurve.blog.fc2.com/
+```
