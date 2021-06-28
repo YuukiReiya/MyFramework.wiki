@@ -28,3 +28,5 @@ $ git update-index --no-skip-worktree <ファイルパス>
 ```
 $ git ls-files -v
 ```
+詳しい違いはリンクを確認。<br>
+正直**skip-worktree**で良さそう。
