@@ -20,6 +20,8 @@ https://qiita.com/unsoluble_sugar/items/14bea376d8e6fce82eb3
 **.gitconfig**
 
 <details><summary>Config</summary>
+
+```md
 [alias]
 	co = checkout
 	st = status -uall
@@ -38,6 +40,8 @@ https://qiita.com/unsoluble_sugar/items/14bea376d8e6fce82eb3
 	ui = true
 [core]
 	autoCRLF = false
+```
+
 </details>
 
 ## Reference<参考>
