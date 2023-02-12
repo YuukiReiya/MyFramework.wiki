@@ -12,6 +12,11 @@
 **Unity Editorで再生したときに"Hold on..."のポップアップが出る問題**
 <br>[こっち](https://github.com/YuukiReiya/Template-OnlineProject/wiki/%E5%82%99%E5%BF%98%E9%8C%B2)
 
+**Macのssh設定**
+
+〜MacでGit(PrivateRepository)を使えるようになるまで〜
+https://qiita.com/unsoluble_sugar/items/14bea376d8e6fce82eb3
+
 ## Reference<参考>
 
 **Editor拡張**
