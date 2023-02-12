@@ -17,6 +17,29 @@
 〜MacでGit(PrivateRepository)を使えるようになるまで〜
 https://qiita.com/unsoluble_sugar/items/14bea376d8e6fce82eb3
 
+**.gitconfig**
+
+<details><summary>Config</summary>
+[alias]
+	co = checkout
+	st = status -uall
+	ft = fetch
+	emptycommit = commit --allow-empty
+	br = branch
+	log1 = log --oneline
+	onelog = log --oneline
+	onelinelog = log --oneline
+	cp = cherry-pick
+	prevcommit = commit --no-edit --amend
+	skipwork = update-index --skip-worktree
+	unskipwork = update-index --no-skip-worktree
+	swst = ls-files -v
+[color]
+	ui = true
+[core]
+	autoCRLF = false
+</details>
+
 ## Reference<参考>
 
 **Editor拡張**
