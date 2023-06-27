@@ -44,6 +44,11 @@ https://qiita.com/unsoluble_sugar/items/14bea376d8e6fce82eb3
 
 </details>
 
+**UML図**
+
+vscodeでUML図を書く。
+[PlantUMLのMac導入。](https://toronavi.com/mac-vscod-pu)
+
 ## Reference<参考>
 
 **Editor拡張**
