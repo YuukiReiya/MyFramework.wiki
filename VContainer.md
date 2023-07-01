@@ -2,6 +2,9 @@ https://qiita.com/sakano/items/b91e01f7fc0a946090ac
 
 # Install - 導入
 
+<details><summary>導入</summary>
+
+
 [こちら](https://vcontainer.hadashikick.jp/ja/getting-started/installation)を参考にしたところインストールする方法は３つ。<br>
 ・UPMを使う。<br>
 ・OpenUPMを使う。<br>
@@ -36,3 +39,8 @@ $openupm add jp.hadashikick.vcontainer
 ## .unitypackage
 
 [Releases](https://github.com/hadashiA/VContainer/releases) ページから .unitypackage をダウンロードして開きます。
+
+</details>
+
+# 使い方
+
