@@ -9,6 +9,8 @@ https://qiita.com/sakano/items/b91e01f7fc0a946090ac
 
 VContainerのGitリポジトリは[こちら](https://github.com/hadashiA/VContainer)
 
+OpenUPMはupmパッケージを入れないといけない点で面倒なのでUPMを使ったmanifest記載が楽そう。
+
 ## UPM
 
 1. `プロジェクトの Packages/manifest.json` ファイルを開く。<br>
